@@ -1,6 +1,6 @@
 
 
-## Navigation
+## Menu
 
 - [Accueil](Home)
 - [Introduction](Introduction)
