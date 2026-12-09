@@ -1,3 +1,5 @@
+COMPETITIONS WEB_APP
+
 This 3-tier web application developed in HTML/CSS/Javascript (Vue.js) using Node.js/Express REST APIs in the backend, displays and queries various sports competitions results: cycling, running and open-water swimming.
 
 One of the objectives is to evaluate the different possible frontend frameworks (Vue.js vs Angular vs React.js) and backend frameworks (Node.js/Express vs Java/Spring Boot vs Python/FastAPI vs ASP.NET Core). Various evaluation criteria will be considered.
