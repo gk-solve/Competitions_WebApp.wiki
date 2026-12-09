@@ -52,3 +52,53 @@ A SQLite database file, `data/Competitions.sqlite`, opened read-only by the API:
 - `Results`: one row per competitor per track (elapsed time in ms, rank, status `FINISHED` / `DNF` / `DNS` / `DSQ`), linked to the two tables above by foreign keys
 - `Results_View`: a view joining the three tables, which also formats the elapsed time as `HH:MM:SS.mmm`
 
+## Languages and frameworks
+
+| Layer | Technology | Role |
+|---|---|---|
+| Frontend | [Vue.js](https://vuejs.org/) 3 | UI components and reactivity |
+| | [Vue Router](https://router.vuejs.org/) 5 | Client-side navigation between pages |
+| | [Vite](https://vite.dev/) 8 | Build tool (bundles `client-vue/src` into `client-vue/dist`) |
+| | [oxlint](https://oxc.rs/) | JavaScript linter (`npm run lint`) |
+| | HTML / CSS | Page shell and global stylesheet |
+| Backend | [Node.js](https://nodejs.org/) | JavaScript runtime |
+| | [Express](https://expressjs.com/) 5 | HTTP server and REST API routing |
+| | [better-sqlite3](https://github.com/WiseLibs/better-sqlite3) 12 | SQLite driver |
+| Database | [SQLite](https://sqlite.org/) 3 | Embedded relational database (single file) |
+
+## Folder structure
+
+```text
+Competitions_WebApp/
+├── client-vue/                 # Presentation layer: Vue 3 SPA
+│   ├── index.html              #   HTML shell (links css/style.css and the favicon)
+│   ├── vite.config.js          #   Vite build configuration
+│   ├── package.json            #   Frontend dependencies and npm scripts
+│   ├── src/
+│   │   ├── main.js             #   App entry point and route declarations
+│   │   ├── App.vue             #   Shared layout: header, navigation, footer
+│   │   ├── api.js              #   fetchJson() helper for calling the REST API
+│   │   ├── useFetchJson.js     #   Composable exposing { data, error } to pages
+│   │   ├── DataTable.vue       #   Generic table component used by the data pages
+│   │   └── pages/              #   One component per route
+│   │       ├── Home.vue
+│   │       ├── Competitions.vue
+│   │       ├── Competitors.vue
+│   │       └── Results.vue
+│   └── dist/                   #   Production build (generated, not versioned)
+├── server/                     # Business logic layer: Express REST API
+│   ├── index.js                #   API routes, static file serving, error handling
+│   ├── db.js                   #   Read-only SQLite connection factory
+│   ├── errors.js               #   ApiError class (HTTP status + error code)
+│   └── package.json            #   Backend dependencies
+├── data/
+│   └── Competitions.sqlite     # Data layer: SQLite database
+├── css/
+│   └── style.css               # Global stylesheet
+├── assets/
+│   └── favicon.ico
+├── Screenshots/                # Application screenshots used in this README
+│   └── CompetitionsWebAppV02-Screenshot.png
+├── CLAUDE.md                   # Guidance for Claude Code when working in this repo
+└── README.md
+```
