@@ -1,5 +1,3 @@
-Welcome to the Competitions_WebApp wiki!
-
 ## Overview
 
 This 3-tier web application developed in HTML/CSS/Javascript (Vue.js) using Node.js/Express REST APIs in the backend, displays and queries various sports competitions results: cycling, running and open-water swimming.
