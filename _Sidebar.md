@@ -2,6 +2,6 @@
 
 ## Menu
 
-- [Homepage](Home)
-- [Intro](Introduction)
-- [Tech architecture](Architecture)
+- [Home](Home)
+- [Introduction](Introduction)
+- [Technical architecture](Architecture)
