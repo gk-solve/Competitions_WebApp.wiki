@@ -31,3 +31,7 @@ One of the objectives is to evaluate the different possible frontend frameworks 
 | Testing | Test environment set up | Claude Code |
 | Testing | Tests execution | gk-solve |
 | Documentation | README file | Claude Code + gk-solve |
+
+## Screenshots
+
+<img width="1049" height="613" alt="CompetitionsWebAppV02-Screenshot" src="https://github.com/user-attachments/assets/1c40b67b-b4a3-4b16-8004-893a51e55fec" />
